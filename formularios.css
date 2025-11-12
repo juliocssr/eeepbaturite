@@ -1,0 +1,51 @@
+h1 {
+    text-align: center;
+
+}
+
+nav {
+    text-align: center;
+    font-size: 20px;
+}
+
+p {
+    font-size: 20px;
+    font-family: cursive 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+body {
+    background-image: url(Emblema\ do\ Governo\ do\ Ceará.png);
+    background-repeat: no-repeat;
+    background-position: 5px 1px;
+    background-size: cover;
+}
+
+fieldset {
+    border: 4px double black;
+    border-width: 10px;
+
+}
+
+footer {
+    font-size: 20px;
+    height: 30px;
+    
+}
+
+label,
+input,
+select,
+textarea {
+    display: block;
+    margin-bottom: 10px;
+}
+
+legend {
+    font-size: 20px;
+}
+button[type="reset"]{
+    color: red;
+}
+ button[type="submit"]{
+    color: blue;
+ }

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="formularios.css">
+</head>
+
+<body>
+    <header>
+        <h1>Bem-vindo à inscrição da EEEP (Escola Estadual de Educação Profissional) de Baturité</h1>
+        <nav>
+            <a href="https://www.google.com/maps/place/EEEP+de+Baturit%C3%A9/@-4.35163,-38.8574218,17z/data=!3m1!4b1!4m6!3m5!1s0x7bf2502cb52001d:0xc8f37815009dae2f!8m2!3d-4.3516354!4d-38.8548469!16s%2Fg%2F11g4hv2s8y?entry=ttu&g_ep=EgoyMDI1MTAxMy4wIKXMDSoASAFQAw%3D%3D">LOCALIZAÇÃO</a>
+            
+        </nav>
+    </header>
+
+    <main>
+        <p>Aqui você realizará a sua inscrição para o curso, preenchendo com seus dados:</p>
+    </main>
+
+    <aside>
+        <h3>Links úteis</h3>
+        <ul>
+            <li><a href="https://www.eeepdebaturite.com/">SITE DA EEEP DE BATURITÉ</a></li>
+            <li><a href="EEEP-DE-BATURITE-EDITAL-03-2024-MATRICULAS-2025.pdf">EDITAL DAS INSCRIÇÕES 2025</a></li>
+        </ul>
+    </aside>
+    <fieldset>
+        <legend>INFORMACOES PESSOAIS</legend>
+
+        <form action="formulario dps do enviar.html" method="POST">
+            <label for="nome">Nome:</label>
+            <input type="text"  name="nome" placeholder="Digite seu nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" name="E-mail" placeholder="exemplo@dominio.com" required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel"  name="telefone" placeholder="(99) 99999-9999">
+
+            <label for="idade">Idade:</label>
+            <input type="number"  name="idade" min="10" max="100" placeholder="10-100">
+
+
+
+            <label for="assunto">Curso:*</label>
+            <select name="assunto" id="assunto" required>
+                <option value="">Selecione um curso</option placeholder="selecione seu curso">
+                <option value="informatica">informatica</option>
+                <option value="logistica">logistica</option>
+                <option value="administração">administração</option>
+                <option value="" contabilidade>contabilidade</option>
+            </select>
+            <textarea id="mensagem" name="mensagem" rows="4" cols="30"
+                placeholder="Digite sua mensagem aqui..."></textarea>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Cancelar</button>
+
+        </form>
+    </fieldset>
+    <footer>
+        © 2025 - Feita por Julio Cesar e Ermin | 1° Informática
+    </footer>
+
+
+
+
+</body>
+
+</html>
